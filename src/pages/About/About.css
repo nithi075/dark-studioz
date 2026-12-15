@@ -1,0 +1,12 @@
+/* About styles */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:4rem;max-width:1200px;margin-inline:auto}
+.stats__item{border-top:1px solid var(--gold);padding-top:1.4rem}
+.stats__item strong{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:500;color:var(--gold2);line-height:1.2;margin-bottom:.6rem}
+.stats__item span{font-size:.9rem;opacity:.85}
+
+@media(max-width:1000px){
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:780px){
+  .stats{grid-template-columns:1fr}
+}

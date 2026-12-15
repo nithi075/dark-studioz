@@ -1,0 +1,4 @@
+/* Preloader styles */
+.preloader{position:fixed;inset:0;z-index:200;background:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem}
+.preloader img{width:min(300px,70vw);height:auto}
+.preloader__line{display:block;width:min(220px,50vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);transform-origin:center}

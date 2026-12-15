@@ -1,0 +1,10 @@
+/* LeadPopup styles */
+.lead{position:fixed;inset:0;z-index:120;background:rgba(40,51,31,.82);display:grid;place-items:center;padding:1.2rem;overflow-y:auto}
+.lead__panel{position:relative;width:min(460px,100%);background:var(--paper);border-top:3px solid var(--gold);padding:2.2rem 2rem 1.8rem}
+.lead__logo{height:48px;width:auto;margin:0 auto 1rem;background:var(--green);padding:6px 14px}
+.lead h2{font-size:1.8rem;text-align:center}
+.lead__sub{text-align:center;margin:.4rem 0 1.2rem;font-size:.95rem}
+.lead__close{position:absolute;right:.8rem;top:.5rem;width:40px;height:40px;border:0;background:none;font-size:2rem;line-height:1;cursor:pointer;color:var(--ink)}
+.lead__later{color:var(--ink);border-color:rgba(40,51,31,.35)}
+.lead__done{text-align:center;padding:1rem 0}
+.lead__done p{margin:.8rem 0 1.4rem}

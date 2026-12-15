@@ -1,0 +1,10 @@
+/* InstagramGrid styles */
+.igrid__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem;max-width:1300px;margin:0 auto}
+.igrid__item{position:relative;display:block;aspect-ratio:1;overflow:hidden}
+.igrid__hover{position:absolute;inset:0;display:grid;place-items:center;background:rgba(40,51,31,.6);color:var(--gold2);font-size:1.8rem;opacity:0;transition:opacity .35s}
+.igrid__item:hover .igrid__hover,.igrid__item:focus-visible .igrid__hover{opacity:1}
+.igrid__item:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.igrid .section__head h2 a{text-decoration:none;color:var(--goldtext)}
+.igrid .section__head h2 a:hover{color:var(--gold)}
+@media(max-width:1000px){.igrid__grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.igrid__grid{grid-template-columns:repeat(2,1fr)}}

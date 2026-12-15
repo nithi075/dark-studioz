@@ -1,0 +1,11 @@
+/* Testimonial page styles */
+.tform{max-width:720px;margin:0 auto}
+.stars{border:0;padding:0;display:grid;gap:.4rem}
+.stars legend{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:.4rem}
+.stars__row{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:.2rem}
+.stars__opt{position:relative}
+.stars__opt input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.stars__opt label{font-size:2.2rem;line-height:1;color:#c9c9c0;cursor:pointer;transition:color .2s;display:block;padding:0 .15rem}
+.stars__opt input:checked~label,.stars__opt:hover label,.stars__opt:hover~.stars__opt label{color:var(--gold)}
+.stars__opt input:focus-visible~label{outline:2px solid var(--gold);outline-offset:2px}
+.stars small{font-size:.8rem;color:#a23b4b}

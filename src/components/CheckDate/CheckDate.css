@@ -1,0 +1,8 @@
+/* CheckDate styles */
+.cdate{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;align-items:flex-start;max-width:760px;margin:0 auto 1.6rem}
+.cdate__field{flex:1 1 200px;text-align:left}
+.cdate input{width:100%;font:inherit;font-size:.95rem;padding:.95rem 1rem;border:1px solid transparent;background:var(--paper);color:var(--ink)}
+.cdate input:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
+.cdate input[aria-invalid="true"]{border-color:var(--rose)}
+.cdate small{display:block;margin-top:.3rem;font-size:.78rem;color:var(--rose)}
+.cdate .btn{flex:0 0 auto;padding-block:1.05rem}

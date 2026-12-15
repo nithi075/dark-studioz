@@ -1,0 +1,23 @@
+/* Navbar styles */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1.3rem 4vw;color:#fff;transition:.35s}
+.nav--solid{background:rgba(40,51,31,.94);backdrop-filter:blur(8px);padding:.8rem 4vw}
+.nav__brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.nav__brand picture{display:block}
+.nav__brand img{height:46px;width:auto;display:block}
+.nav__links{display:flex;gap:2.2rem}
+.nav__links a{text-decoration:none;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;padding:.3rem 0;border-bottom:1px solid transparent;transition:.25s}
+.nav__links a:hover,.nav__links a.active{border-color:var(--gold);color:var(--gold2)}
+.nav__toggle{display:none;background:none;border:0;width:34px;height:26px;position:relative;cursor:pointer}
+.nav__toggle i{position:absolute;left:4px;right:4px;height:1.5px;background:#fff;transition:.3s}
+.nav__toggle i:first-child{top:9px}.nav__toggle i:last-child{top:16px}
+.nav__toggle[aria-expanded="true"] i:first-child{top:13px;transform:rotate(45deg)}
+.nav__toggle[aria-expanded="true"] i:last-child{top:13px;transform:rotate(-45deg)}
+
+@media(max-width:780px){
+  .nav,.nav--solid{height:54px;padding:0 5vw}
+  .nav__brand img{height:30px}
+  .nav__toggle{display:block}
+  .nav__links{position:fixed;inset:54px 0 auto 0;background:rgba(40,51,31,.97);flex-direction:column;gap:0;padding:1rem 6vw 2rem;transform:translateY(-130%);transition:transform .4s}
+  .nav__links.is-open{transform:none}
+  .nav__links a{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.8rem}
+}

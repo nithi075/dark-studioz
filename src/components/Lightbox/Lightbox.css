@@ -1,0 +1,7 @@
+/* Lightbox styles */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(24,31,18,.96);display:flex;align-items:center;justify-content:center;padding:4vh 6vw}
+.lightbox img{max-height:92vh;max-width:100%;object-fit:contain}
+.lightbox button{position:absolute;background:none;border:0;color:#fff;cursor:pointer;font-size:3rem;line-height:1;padding:1rem}
+.lightbox__close{top:.5rem;right:1.2rem}
+.lightbox__nav{top:50%;transform:translateY(-50%)}
+.lightbox__nav--prev{left:.5rem}.lightbox__nav--next{right:.5rem}

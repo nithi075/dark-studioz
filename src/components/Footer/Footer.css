@@ -1,0 +1,18 @@
+/* Footer styles */
+.footer{background:var(--ink);color:#d5dccb;padding:5rem 6vw 2rem;font-size:.85rem}
+.footer__grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer__logo{height:68px;width:auto;margin-bottom:1rem}
+.footer__tag{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--gold2)}
+.footer__social{display:flex;gap:.8rem;margin-top:1.2rem}
+.footer__social a{width:40px;height:40px;border:1px solid rgba(245,204,66,.4);border-radius:50%;display:grid;place-items:center;color:var(--gold2);transition:.3s}
+.footer__social a:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.footer a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.footer .footer__h{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--gold2);font-size:1.2rem;margin-bottom:1rem}
+.footer a{text-decoration:none}.footer a:hover{color:var(--rose)}
+.footer p+p{margin-top:.5rem}
+.footer__copy{border-top:1px solid rgba(255,255,255,.12);padding-top:1.5rem;font-size:.72rem;opacity:.7}
+
+@media(max-width:1000px){
+  .footer__grid{grid-template-columns:1fr}
+}
+.footer__copy a{text-decoration:underline}

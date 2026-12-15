@@ -1,0 +1,4 @@
+/* Privacy styles */
+.legal{max-width:820px;margin:0 auto}
+.legal h2{font-size:1.6rem;margin:2.2rem 0 .6rem}
+.legal a{color:var(--goldtext);text-decoration:underline}

@@ -1,0 +1,16 @@
+/* Testimonials styles */
+.testi__stage{max-width:860px;margin:0 auto;text-align:center;min-height:260px;display:grid;align-items:center;outline-offset:8px;touch-action:pan-y}
+.testi__stage:focus-visible{outline:2px solid var(--gold2)}
+.testi__item{cursor:grab;padding:0 1rem}
+.testi__photo{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto 1rem;border:1px solid var(--gold)}
+.testi__mark{display:block;font-family:var(--serif);font-size:4.5rem;line-height:.6;color:var(--gold);height:2rem}
+.testi blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.45;margin:1rem 0 1.6rem}
+.testi figcaption strong{display:block;font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);font-weight:500}
+.testi figcaption span{display:block;margin-top:.3rem;font-size:.85rem;color:#C5D6BE}
+.testi__dots{display:flex;justify-content:center;gap:.4rem;margin-top:2rem}
+.testi__dots button{width:28px;height:28px;background:none;border:0;cursor:pointer;position:relative}
+.testi__dots button::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1px solid var(--gold);transition:.3s}
+.testi__dots button.is-on::after{background:var(--gold)}
+.testi__dots button:focus-visible{outline:2px solid var(--gold2);border-radius:4px}
+.testi__stars{display:block;color:var(--gold2);letter-spacing:.25em;margin-top:.4rem}
+.testi__cta{text-align:center;margin-top:2rem}

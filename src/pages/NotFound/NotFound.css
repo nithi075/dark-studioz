@@ -1,0 +1,9 @@
+/* NotFound styles */
+.nf{min-height:100vh;display:grid;place-items:center;text-align:center;padding:8rem 6vw 5rem;background:var(--green);color:var(--paper)}
+.nf img{margin:0 auto 1.5rem;width:min(220px,60vw);height:auto}
+.nf__num{font-family:var(--serif);font-size:clamp(5rem,16vw,10rem);line-height:1;color:var(--gold)}
+.nf__num span{font-size:.5em;vertical-align:middle;margin:0 .08em;color:var(--gold2);display:inline-block;animation:nf-spin 8s linear infinite}
+.nf h1{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.8rem 0 1rem}
+.nf__text{max-width:520px;margin:0 auto;color:#d5dccb}
+@keyframes nf-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.nf__num span{animation:none}}

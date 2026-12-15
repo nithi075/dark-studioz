@@ -1,0 +1,10 @@
+/* Contact styles */
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:5vw;max-width:1150px;margin:0 auto}
+.info{background:var(--green);color:#F8F5EE;padding:2.6rem;align-self:start}
+.info h3{margin-bottom:1rem;color:var(--gold2)}
+.info a{color:var(--gold2)}
+
+@media(max-width:1000px){
+  .contact{grid-template-columns:1fr}
+}
+

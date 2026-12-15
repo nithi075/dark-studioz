@@ -1,0 +1,5 @@
+/* Marquee styles */
+.marquee{overflow:hidden;background:var(--ink);color:var(--gold2);padding:1.1rem 0;border-block:1px solid rgba(245,204,66,.25)}
+.marquee__track{display:flex;width:max-content}
+.marquee__track span{font-family:var(--serif);font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;padding-right:2.2rem}
+.marquee__track i{font-style:normal;color:var(--rose);margin-left:2.2rem;font-size:.9rem}
